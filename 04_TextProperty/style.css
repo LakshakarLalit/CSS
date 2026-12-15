@@ -1,5 +1,6 @@
-p{
+#kwin{
     text-align: right;
+    line-height: 25px;
 }
 
 h1{
@@ -26,4 +27,19 @@ h4{
     font-weight: 900;
     font-size: xx-large;
     font-family: cursive;
+}
+
+#one{
+    font-size: 20px;
+    text-transform: lowercase;
+}
+
+#two{
+    font-size: 8px;
+    text-transform: capitalize;
+}
+
+#three{
+    font-size: 48px;
+    text-transform: uppercase;
 }
